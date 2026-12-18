@@ -14,9 +14,9 @@ export function Footer() {
         </div>
         <div className="space-y-2.5 text-[15px]">
           <p className="text-[13px] uppercase tracking-[0.14em] text-muted">Product</p>
-          <a className="block text-ink-2 hover:text-ink" href="/#how">How it works</a>
-          <a className="block text-ink-2 hover:text-ink" href="/#languages">Languages</a>
-          <a className="block text-ink-2 hover:text-ink" href="/#pricing">Pricing</a>
+          <Link className="block text-ink-2 hover:text-ink" href="/#how">How it works</Link>
+          <Link className="block text-ink-2 hover:text-ink" href="/#languages">Languages</Link>
+          <Link className="block text-ink-2 hover:text-ink" href="/#pricing">Pricing</Link>
         </div>
         <div className="space-y-2.5 text-[15px]">
           <p className="text-[13px] uppercase tracking-[0.14em] text-muted">Company</p>

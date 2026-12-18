@@ -29,12 +29,11 @@ export function LiveTranscript() {
   useEffect(() => {
     if (!inView) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) {
-      setLine(LINES.length);
-      setSummary(true);
-      return;
-    }
     const timers: ReturnType<typeof setTimeout>[] = [];
+    if (reduce) {
+      timers.push(setTimeout(() => { setLine(LINES.length); setSummary(true); }, 0));
+      return () => timers.forEach(clearTimeout);
+    }
     let t = 400;
     LINES.forEach((l, i) => {
       timers.push(setTimeout(() => { setLine(i + 1); setWords(0); }, t));

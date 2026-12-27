@@ -42,7 +42,8 @@ export default function Privacy() {
 
       <h2>Who processes your data</h2>
       <p>
-        Speech-to-text runs on servers we operate. To write summaries, pull out tasks and answer questions, the transcript
+        To turn speech into text and tell speakers apart, the audio is sent to our speech-to-text provider, Sarvam AI. If
+        that service is unavailable, this runs on servers we operate instead. To write summaries, pull out tasks and answer questions, the transcript
         text (not the audio) is sent to our AI provider, Anthropic, under terms that do not allow it to train its models on
         your data. We use trusted providers for hosting and for sending sign-in codes by SMS. We do not sell your data.
       </p>
